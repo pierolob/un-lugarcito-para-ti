@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#11172d">
+<meta name="description" content="Una pequeña colección de cinco sobres para abrir sin prisa. Hecho con cariño, Piero.">
+<title>Un lugarcito para ti ♡</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap');
+:root{
+ --ink:#f9f1e8;--muted:#c7c4d5;--gold:#e7c995;--rose:#d99eaa;
+ --night:#0b1021;--night2:#151d36;--panel:#1b2542;--paper:#fff8ed;--paperInk:#3b3440;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;min-height:100vh;color:var(--ink);font-family:'DM Sans',sans-serif;background:
+ radial-gradient(ellipse at 50% -10%,#485174 0%,#202b4a 27%,#111a33 56%,#090e1d 100%);overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.55;background-image:
+ radial-gradient(1px 1px at 7% 12%,#fff 99%,transparent),radial-gradient(2px 2px at 22% 35%,#f8dfb5 99%,transparent),
+ radial-gradient(1px 1px at 46% 14%,#fff 99%,transparent),radial-gradient(1px 1px at 71% 29%,#fff 99%,transparent),
+ radial-gradient(2px 2px at 88% 16%,#f7dfb6 99%,transparent),radial-gradient(1px 1px at 93% 72%,#fff 99%,transparent),
+ radial-gradient(1px 1px at 13% 81%,#fff 99%,transparent),radial-gradient(1px 1px at 58% 87%,#fff 99%,transparent);
+ background-size:330px 290px;z-index:0}
+button{font:inherit}
+.app{position:relative;z-index:1;max-width:980px;margin:auto;padding:22px 20px 50px}
+.topbar{display:flex;justify-content:space-between;align-items:center;gap:12px;color:#d5d0df;font-size:12px;letter-spacing:.12em;text-transform:uppercase}
+.brand{display:flex;align-items:center;gap:9px}
+.brand-mark{width:29px;height:29px;border:1px solid #e7c99588;border-radius:50%;display:grid;place-items:center;color:var(--gold);font-size:15px}
+.top-note{color:#c7b9c6;font-size:11px;letter-spacing:.08em}
+.hero{text-align:center;padding:54px 10px 28px;position:relative}
+.moon{width:76px;height:76px;border-radius:50%;margin:0 auto 24px;background:radial-gradient(circle at 34% 30%,#fff5d9,#f1d9a6 60%,#d4b77f);box-shadow:0 0 28px #f4dba877,0 0 85px #f4dba833;position:relative}
+.moon:after{content:"";position:absolute;width:20px;height:20px;border-radius:50%;background:#e0c58f;opacity:.35;left:17px;top:18px;box-shadow:23px 22px 0 -6px #c4a875}
+.eyebrow{font-size:10px;letter-spacing:.28em;text-transform:uppercase;color:var(--gold)}
+h1,h2,h3{font-family:'Playfair Display',Georgia,serif;font-weight:400}
+h1{font-size:clamp(39px,7vw,68px);line-height:1.04;letter-spacing:-.035em;margin:15px auto 16px;max-width:760px}
+h1 em{font-weight:400;color:#f0d5ac}
+.hero-copy{max-width:520px;margin:0 auto;color:#d6d2df;font-family:'Playfair Display',serif;font-size:clamp(16px,2.4vw,20px);line-height:1.65}
+.divider{height:1px;width:76px;background:linear-gradient(90deg,transparent,var(--gold),transparent);margin:25px auto}
+.intro{max-width:530px;margin:auto;color:#b9b8c9;font-size:13px;line-height:1.8}
+.section-head{text-align:center;margin:26px 0 19px}
+.section-head h2{font-size:25px;margin:0 0 7px}
+.section-head p{font-size:12px;color:#b9b8c9;margin:0}
+.progress-wrap{max-width:530px;margin:0 auto 23px;display:flex;align-items:center;gap:12px;color:#c9c4d3;font-size:11px}
+.progress{height:3px;background:#ffffff20;border-radius:20px;flex:1;overflow:hidden}
+.progress span{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--rose),var(--gold));border-radius:20px;transition:width .35s}
+.grid{display:grid;grid-template-columns:repeat(6,1fr);gap:15px;max-width:740px;margin:0 auto}
+.envelope-card{grid-column:span 2;min-width:0;position:relative;border:1px solid #f3dfbd38;border-radius:17px;padding:0;background:linear-gradient(145deg,#263252,#18223d 72%);color:var(--ink);cursor:pointer;text-align:center;overflow:hidden;min-height:222px;box-shadow:0 15px 35px #03081755;transition:transform .25s,border-color .25s,box-shadow .25s}
+.envelope-card:nth-child(4){grid-column:2/span 2}
+.envelope-card:nth-child(5){grid-column:4/span 2}
+.envelope-card:hover,.envelope-card:focus-visible{transform:translateY(-5px);border-color:#e7c99599;box-shadow:0 19px 42px #03081788;outline:none}
+.card-top{height:125px;display:grid;place-items:center;position:relative;background:radial-gradient(ellipse at 50% 100%,#e4c48b28,transparent 62%)}
+.envelope-art{width:105px;height:73px;position:relative;filter:drop-shadow(0 8px 9px #05091677);transition:transform .3s}
+.envelope-card:hover .envelope-art{transform:translateY(-4px) rotate(-2deg)}
+.env-body{position:absolute;inset:0;border-radius:5px;background:linear-gradient(145deg,#fff4df,#dfc7a8);overflow:hidden}
+.env-body:before,.env-body:after{content:"";position:absolute;inset:0;background:#d5bd9c}
+.env-body:before{clip-path:polygon(0 0,50% 56%,100% 0);background:#f9ebd4}
+.env-body:after{clip-path:polygon(0 100%,50% 43%,100% 100%);background:#e8d4b8}
+.seal{position:absolute;z-index:2;left:50%;top:48%;transform:translate(-50%,-50%);width:29px;height:29px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(145deg,#d9a6a9,#a96f7d);color:#fff4e8;font-size:15px;box-shadow:0 2px 7px #53374755}
+.card-number{font-size:9px;letter-spacing:.2em;color:var(--gold)}
+.card-title{font-family:'Playfair Display',serif;font-size:18px;line-height:1.25;padding:7px 17px 0}
+.card-hint{font-size:10px;color:#b8b5c7;margin-top:8px;letter-spacing:.04em}
+.opened-tag{display:none;position:absolute;right:11px;top:10px;color:#f0d6a7;font-size:9px;letter-spacing:.1em;text-transform:uppercase}
+.envelope-card.opened .opened-tag{display:block}
+.envelope-card.opened .seal{background:linear-gradient(145deg,#c9b27c,#a88b50)}
+.closing{max-width:550px;text-align:center;margin:28px auto 0;color:#c4bfd0;font-family:'Playfair Display',serif;font-style:italic;font-size:16px;line-height:1.6}
+.footer{text-align:center;margin-top:48px;padding-top:20px;border-top:1px solid #ffffff18;color:#a9a7bb;font-size:11px;letter-spacing:.06em}
+.footer strong{display:block;color:var(--gold);font:italic 20px 'Playfair Display',serif;margin-top:7px;letter-spacing:0}
+.modal{position:fixed;inset:0;z-index:5;display:none;align-items:center;justify-content:center;padding:18px;background:#060a17d9;backdrop-filter:blur(12px)}
+.modal.show{display:flex;animation:fade .2s ease}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+.letter{position:relative;width:min(560px,100%);max-height:min(84vh,760px);overflow:auto;border-radius:7px;padding:37px 34px 30px;background:
+ radial-gradient(ellipse at 50% 0%,#fffdf7,#f8eddb 78%);color:var(--paperInk);box-shadow:0 28px 90px #0009;border:1px solid #e1cda9}
+.letter:before{content:"";position:absolute;inset:9px;border:1px solid #d9c49f;pointer-events:none}
+.letter:after{content:"✧";position:absolute;top:17px;right:22px;color:#b18b57;font-size:18px}
+.letter-kicker{text-align:center;color:#a38454;font-size:9px;letter-spacing:.23em;text-transform:uppercase}
+.letter h2{text-align:center;font-size:clamp(25px,5vw,34px);line-height:1.15;margin:17px 0 23px;color:#38313b}
+.letter-content{font:16px/1.85 'Playfair Display',Georgia,serif}
+.letter-content p{margin:0 0 15px}
+.letter-sign{text-align:center;color:#a66f7a;font:italic 17px 'Playfair Display',serif;line-height:1.6;margin:24px 0 5px}
+.modal-actions{display:flex;justify-content:center;gap:10px;margin-top:22px;position:relative}
+.pill{border:1px solid #b99c6e;border-radius:99px;background:transparent;color:#574b42;padding:10px 17px;font-size:11px;cursor:pointer}
+.pill.primary{background:#283451;color:#fff5e8;border-color:#283451}
+.pill:focus-visible{outline:2px solid #a66f7a;outline-offset:3px}
+.sparkle{position:fixed;pointer-events:none;color:#f2d8a6;animation:twinkle 3s ease-in-out infinite}
+@keyframes twinkle{0%,100%{opacity:.25;transform:scale(.8)}50%{opacity:.9;transform:scale(1.15)}}
+@media(max-width:640px){
+ .app{padding:17px 15px 35px}.hero{padding-top:43px}.moon{width:61px;height:61px;margin-bottom:20px}
+ .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}
+ .envelope-card,.envelope-card:nth-child(4),.envelope-card:nth-child(5){grid-column:auto;min-height:202px}
+ .envelope-card:nth-child(5){grid-column:1/-1;max-width:calc(50% - 6px);width:100%;justify-self:center}
+ .card-top{height:108px}.envelope-art{transform:scale(.9)}.card-title{font-size:16px;padding-inline:10px}
+ .letter{padding:34px 24px 24px}.letter-content{font-size:15px}
+}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+<div class="app">
+ <div class="topbar">
+  <div class="brand"><span class="brand-mark">✧</span><span>Un detalle pequeño</span></div>
+  <div class="top-note">hecho con cariño</div>
+ </div>
+
+ <header class="hero">
+  <div class="moon" aria-hidden="true"></div>
+  <div class="eyebrow">Una pausa bonita en medio de todo</div>
+  <h1>Un lugarcito<br><em>para ti</em></h1>
+  <p class="hero-copy">No todos los regalos llegan envueltos.<br>Algunos aparecen para recordarnos que todavía existen cosas bonitas.</p>
+  <div class="divider"></div>
+  <p class="intro">Preparé cinco pequeños sobres. No tienes que abrirlos todos ahora: elige el que te haga falta, guarda los demás y vuelve cuando quieras. Aquí no hay prisa. ♡</p>
+ </header>
+
+ <section aria-labelledby="chooseTitle">
+  <div class="section-head">
+   <h2 id="chooseTitle">Elige un sobre</h2>
+   <p>Cada uno guarda unas palabras para un momento distinto.</p>
+  </div>
+  <div class="progress-wrap"><span id="progressText">0 de 5 descubiertos</span><div class="progress"><span id="progressBar"></span></div><span>✦</span></div>
+  <main class="grid">
+   <button class="envelope-card" data-id="0" aria-label="Abrir sobre uno: cuando necesites sonreír">
+    <span class="opened-tag">Descubierto ✓</span><div class="card-top"><div class="envelope-art"><div class="env-body"></div><span class="seal">☼</span></div></div>
+    <div class="card-number">SOBRE 01</div><div class="card-title">Cuando necesites sonreír</div><div class="card-hint">Toca para descubrir</div>
+   </button>
+   <button class="envelope-card" data-id="1" aria-label="Abrir sobre dos: cuando tengas un día largo">
+    <span class="opened-tag">Descubierto ✓</span><div class="card-top"><div class="envelope-art"><div class="env-body"></div><span class="seal">☾</span></div></div>
+    <div class="card-number">SOBRE 02</div><div class="card-title">Cuando tengas un día largo</div><div class="card-hint">Toca para descubrir</div>
+   </button>
+   <button class="envelope-card" data-id="2" aria-label="Abrir sobre tres: cuando quieras escapar un ratito">
+    <span class="opened-tag">Descubierto ✓</span><div class="card-top"><div class="envelope-art"><div class="env-body"></div><span class="seal">✧</span></div></div>
+    <div class="card-number">SOBRE 03</div><div class="card-title">Cuando quieras escapar un ratito</div><div class="card-hint">Toca para descubrir</div>
+   </button>
+   <button class="envelope-card" data-id="3" aria-label="Abrir sobre cuatro: cuando dudes de ti">
+    <span class="opened-tag">Descubierto ✓</span><div class="card-top"><div class="envelope-art"><div class="env-body"></div><span class="seal">♡</span></div></div>
+    <div class="card-number">SOBRE 04</div><div class="card-title">Cuando dudes de ti</div><div class="card-hint">Toca para descubrir</div>
+   </button>
+   <button class="envelope-card" data-id="4" aria-label="Abrir sobre cinco: cuando quieras algo bonito">
+    <span class="opened-tag">Descubierto ✓</span><div class="card-top"><div class="envelope-art"><div class="env-body"></div><span class="seal">☆</span></div></div>
+    <div class="card-number">SOBRE 05</div><div class="card-title">Cuando quieras algo bonito</div><div class="card-hint">Una última sorpresa</div>
+   </button>
+  </main>
+  <p class="closing">«Ojalá entre tus días encuentres muchos motivos pequeños para sonreír. Y si hoy no aparece ninguno, que estas palabras te hagan compañía un ratito».</p>
+ </section>
+ <footer class="footer">Una pequeña coincidencia que quise convertir en detalle<strong>Con cariño, Piero ♡</strong></footer>
+</div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="letterTitle">
+ <article class="letter">
+  <div class="letter-kicker" id="letterKicker">Un sobre para ti</div>
+  <h2 id="letterTitle"></h2>
+  <div class="letter-content" id="letterContent"></div>
+  <div class="letter-sign">Con cariño,<br>Piero ♡</div>
+  <div class="modal-actions">
+   <button class="pill" id="closeBtn">Volver a los sobres</button>
+   <button class="pill primary" id="nextBtn">Otro sobre ✧</button>
+  </div>
+ </article>
+</div>
+<script>
+const notes=[
+ {title:"Una sonrisa pequeñita",body:[
+  "Te propongo una misión muy seria, de esas que no sirven para nada y por eso mismo son importantes: encuentra algo cerca de ti —una nube, una taza, una planta o cualquier objeto— y ponle el nombre más disparatado que se te ocurra.",
+  "A veces el día no necesita cambiar por completo. A veces basta con encontrarle una pequeña tontería que nos haga reír. Ojalá hoy te pase algo así."
+ ]},
+ {title:"No tienes que resolverlo todo hoy",body:[
+  "Si este día se hizo largo, ojalá puedas regalarte unos minutos sin exigencias. Toma algo rico, ponte cómoda y deja que el mundo espere un poquito.",
+  "No todo tiene que quedar resuelto antes de descansar. También mereces pausas, días lentos y momentos en los que no tengas que poder con todo."
+ ]},
+ {title:"Un lugar sin relojes",body:[
+  "Imagina una casita junto al mar. La ventana está abierta, entra una brisa suave y afuera el cielo tiene ese color que aparece justo antes de que anochezca. No hay notificaciones ni pendientes: solo el sonido de las olas y algo rico para tomar.",
+  "Puedes quedarte ahí todo el tiempo que quieras. Este lugar imaginario no tiene reloj y, sobre todo, no te pide nada."
+ ]},
+ {title:"Por si hoy lo olvidas",body:[
+  "Tu manera de reír, tus ocurrencias, tus gustos, tus pequeñas rarezas y esa forma tan tuya de mirar las cosas forman parte de lo que te hace especial.",
+  "No necesitas estar de buen humor siempre, tener todas las respuestas ni convertirte en alguien distinto. Ojalá puedas tratarte con un poquito de la ternura que seguramente sabes ofrecer a quienes quieres."
+ ]},
+ {title:"Qué bonito es coincidir",body:[
+  "Esta última sorpresa no es un acertijo ni una promesa escondida. Es simplemente esto: entre tantas cosas que pasan sin planearse, a veces aparecen conversaciones que hacen más amable un día cualquiera.",
+  "Me alegra que nos hayamos encontrado por aquí y haber tenido una excusa para crear algo distinto. No tienes que responder de ninguna manera especial; quería compartirlo contigo y dejarte una pequeña sonrisa, si se puede.",
+  "Que la vida te sorprenda bonito, incluso en los días más comunes."
+ ]}
+];
+const modal=document.getElementById('modal'), title=document.getElementById('letterTitle'), content=document.getElementById('letterContent');
+const cards=[...document.querySelectorAll('.envelope-card')];
+const seen=new Set();let current=0,lastFocus=null;
+function updateProgress(){
+ const n=seen.size;document.getElementById('progressText').textContent=`${n} de 5 descubiertos`;
+ document.getElementById('progressBar').style.width=`${n*20}%`;
+}
+function openNote(i,focus=true){
+ current=i;const item=notes[i];lastFocus=document.activeElement;
+ document.getElementById('letterKicker').textContent=`SOBRE 0${i+1} · UN MOMENTO PARA TI`;
+ title.textContent=item.title;content.replaceChildren();
+ item.body.forEach(t=>{const p=document.createElement('p');p.textContent=t;content.appendChild(p)});
+ seen.add(i);cards[i].classList.add('opened');updateProgress();
+ modal.classList.add('show');document.body.style.overflow='hidden';
+ document.getElementById('closeBtn').focus();
+}
+function closeNote(){modal.classList.remove('show');document.body.style.overflow='';if(lastFocus)lastFocus.focus()}
+cards.forEach((b)=>b.addEventListener('click',()=>openNote(Number(b.dataset.id))));
+document.getElementById('closeBtn').addEventListener('click',closeNote);
+document.getElementById('nextBtn').addEventListener('click',()=>openNote((current+1)%5,false));
+modal.addEventListener('click',e=>{if(e.target===modal)closeNote()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&modal.classList.contains('show'))closeNote()});
+</script>
+</body>
+</html>

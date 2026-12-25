@@ -1,0 +1,25 @@
+UN LUGARCITO PARA TI — PROYECTO ANDROID
+
+Este proyecto genera un APK de prueba (debug) mediante GitHub Actions.
+No necesitas instalar Android Studio ni Android SDK en tu PC.
+
+PASOS PARA OBTENER EL APK
+1. Entra en https://github.com e inicia sesión.
+2. Pulsa el botón + (arriba a la derecha) y elige New repository.
+3. Ponle un nombre, por ejemplo: un-lugarcito-para-ti
+4. Selecciona Public o Private y pulsa Create repository.
+5. En el repositorio, pulsa Add file > Upload files.
+6. Descomprime este ZIP en tu PC. Abre la carpeta UnLugarcitoParaTi_Android y sube TODO lo que hay dentro, incluida la carpeta oculta .github.
+   IMPORTANTE: sube el contenido de la carpeta, no la carpeta exterior completa.
+7. Pulsa Commit changes.
+8. Abre la pestaña Actions del repositorio. El flujo “Crear APK de Un Lugarcito Para Ti” debería ejecutarse automáticamente.
+9. Cuando termine con una marca verde, abre esa ejecución. Abajo, en Artifacts, descarga “Un-Lugarcito-Para-Ti-APK”.
+10. Descomprime el archivo descargado y encontrarás app-debug.apk. Pásalo a tu teléfono Android e instálalo. Si Android lo solicita, permite instalar aplicaciones desde ese navegador o administrador de archivos.
+
+Si no se ejecuta automáticamente: abre Actions, selecciona “Crear APK de Un Lugarcito Para Ti”, pulsa Run workflow y confirma.
+
+NOTAS
+- El APK se compila en los servidores de GitHub; este ZIP no contiene un APK ya compilado.
+- Es una compilación debug para instalación directa, no una versión publicada en Play Store.
+- El proyecto carga el contenido HTML localmente y está pensado para funcionar sin conexión.
+- No compartas contraseñas ni tokens de GitHub con nadie.
